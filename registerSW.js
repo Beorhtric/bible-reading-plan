@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/bible-reading-plan/sw.js', { scope: '/bible-reading-plan/' })})}
